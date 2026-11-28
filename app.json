@@ -1,0 +1,20 @@
+{
+  "id": "camera",
+  "name": "Camera",
+  "version": "1.0.0",
+  "category": "Media",
+  "brandHex": "#242A36",
+  "permissions": [
+    "HardwareCamera",
+    "StorageMedia"
+  ],
+  "services": [
+    "ILumosCameraService",
+    "ILumosSensorService",
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Camera.AppModule"
+}
