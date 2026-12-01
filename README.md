@@ -1,6 +1,6 @@
 ﻿# LUMOS-App-Camera
 
-Camera viewfinder and photo capture application for [LUMOS](https://github.com/Open-System-Query/LUMOS).
+Camera viewfinder and photo capture application for [LUMOS](https://github.com/Open-System-Query/lumos).
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
